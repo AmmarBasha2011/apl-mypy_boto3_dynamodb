@@ -1,20 +1,20 @@
 {
-  "name": "mypy_boto3_dynamodb",
-  "package": "mypy-boto3-dynamodb",
-  "version": "1.0.0",
-  "title": "مكتبة mypy_boto3_dynamodb — مكتبة mypy_boto3_dynamodb للغة APL للغة APL",
-  "description": "مكتبة mypy_boto3_dynamodb للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_dynamodb.",
-  "entry": "mypy_boto3_dynamodb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mypy-boto3-dynamodb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mypy_boto3_dynamodb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_dynamodb"
+ "name": "mypy_boto3_dynamodb",
+ "package": "mypy-boto3-dynamodb",
+ "version": "1.0.0",
+ "title": "مكتبة mypy_boto3_dynamodb للغة APL",
+ "description": "مكتبة mypy_boto3_dynamodb للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_dynamodb.",
+ "entry": "mypy_boto3_dynamodb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mypy-boto3-dynamodb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mypy_boto3_dynamodb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_dynamodb"
 }
